@@ -1,6 +1,6 @@
 # AI-Ops-Assignment-5
 
-The following assignment contains all the code files required with the specified names within the repository.
+The following assignment contains all the code files required with the pre specified names within the repository.
 
 The video recording for the demonstration of the working commands and code files can be found at https://drive.google.com/file/d/1kQDmi5330s-cVD-39nzJ-cmi3Zl7Vf_z/view?usp=sharing
 
