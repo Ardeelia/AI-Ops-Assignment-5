@@ -1,0 +1,40 @@
+artifact_path: /home/pulkit/AI Ops Assignment 5/mlruns/1/models/m-559a362aaa244a44953fc4e423cc95f9/artifacts
+flavors:
+  python_function:
+    artifacts:
+      model_bundle:
+        path: artifacts/eta_v2.joblib
+        uri: data/eta_v2.joblib
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.14.6
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.17.2
+model_id: m-559a362aaa244a44953fc4e423cc95f9
+model_size_bytes: 212086
+model_uuid: m-559a362aaa244a44953fc4e423cc95f9
+prompts: null
+run_id: 3b012cd040144da0a94a115795398de8
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "distance_km", "required": true}, {"type":
+    "long", "name": "n_stops", "required": true}, {"type": "long", "name": "hour",
+    "required": true}, {"type": "long", "name": "weekday", "required": true}, {"type":
+    "double", "name": "traffic_index", "required": true}, {"type": "long", "name":
+    "rain", "required": true}, {"type": "double", "name": "weight_kg", "required":
+    true}]'
+  outputs: '[{"type": "double", "name": "eta_minutes", "required": true}, {"type":
+    "string", "name": "model_version", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-01 13:17:27.793880'
